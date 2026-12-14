@@ -1,3 +1,6 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Disallow:
+
+# Modificacion Practica 4 - ccruper0503
+Disallow: /privado/
